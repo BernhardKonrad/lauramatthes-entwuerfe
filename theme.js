@@ -1,10 +1,10 @@
-// Colour concept (?farbe=1..13, default 1 "Flyer"; 11–13 use the Greens' corporate design) plus the header themes
+// Colour concept (?farbe=1..13, default 1 "Plakat"; 11–13 use the Greens' corporate design) plus the header themes
 // standard / dark / mering. Loaded in <head> so colours apply before the first paint.
 (() => {
   const KEY = 'lm-theme';
   const THEMES = ['standard', 'dark', 'mering'];
   const CONCEPTS = [
-    { name: 'Flyer', color: '#083335' },
+    { name: 'Plakat', color: '#005659' },
     { name: 'Weiß & Petrol', color: '#083335' },
     { name: 'Navy & Türkis', color: '#001b3d' },
     { name: 'Schiefer & Kupfer', color: '#2e3a44' },

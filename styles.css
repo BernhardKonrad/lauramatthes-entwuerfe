@@ -2,19 +2,19 @@
 /* Farbkonzept 1 „Flyer“ (Standard): Petrol + Türkis auf Hellgrau aus dem Flyer-/Plakatentwurf,
    Magenta nur fürs Wahlkreuz. Die Konzepte 2–10 überschreiben nur ihre Farben (?farbe=2 … 10). */
 :root {
-  --primary: #083335;        /* dunkle Fläche (Petrol) */
+  --primary: #005659;        /* dunkle Fläche: Türkis dunkel vom Plakat */
   --on-primary: #ffffff;
-  --heading: #083335;        /* Überschriften auf hellem Grund */
+  --heading: #005659;        /* Überschriften auf hellem Grund */
   --ink: #1a2326;
   --ink-soft: #323d40;
-  --accent: #1cabb0;         /* Akzent als Fläche */
-  --accent-dark: #148e93;
-  --on-accent: #062628;      /* Schrift auf der Akzentfläche */
-  --accent-text: #0a6b70;    /* Akzent als Schrift auf hellem Grund */
-  --accent-on-dark: #6fd8dc; /* Akzent als Schrift auf dunkler Fläche */
-  --vote: #bd0071;           /* Wahlkreuz */
-  --btn-bg: #083335;
-  --btn-hover: #0f4a4d;
+  --accent: #5ebfbe;         /* Akzent als Fläche: Türkis hell vom Plakat */
+  --accent-dark: #3d9998;    /* Türkis hell, abgedunkelt für weiße Schrift (3,4:1, große Schrift) */
+  --on-accent: #003a3c;      /* Schrift auf der Akzentfläche */
+  --accent-text: #005659;    /* Akzent als Schrift auf hellem Grund */
+  --accent-on-dark: #eee41d; /* Grüngelb vom Plakat – nur auf dunkler Fläche */
+  --vote: #eee41d;           /* Wahlkreuz in Grüngelb wie auf dem Plakat (Magenta ist raus) */
+  --btn-bg: #005659;
+  --btn-hover: #0b6d70;
   --btn-fg: #ffffff;
   --paper: #e7e9ec;          /* Seitenhintergrund */
   --surface: #ffffff;        /* Karten */
@@ -23,16 +23,16 @@
   --sand-2: #c9d0d5;
   --line: #c9d0d5;
   --header-bg: rgba(231, 233, 236, .92);
-  --footer-bg: #052224;
-  --ph-bg: rgba(28, 171, 176, .16);
-  --shadow: rgba(8, 51, 53, .16);
+  --footer-bg: #003a3c;
+  --ph-bg: rgba(94, 191, 190, .22);
+  --shadow: rgba(0, 86, 89, .16);
   --facts-bg: var(--primary);
   --facts-fg: var(--on-primary);
   --facts-key: var(--accent-on-dark);
   --facts-line: rgba(255, 255, 255, .14);
   --expect-bg: var(--primary);
   --expect-fg: var(--on-primary);
-  --slogan-bg: var(--accent-dark); /* Slogan-Balken wie auf dem Flyer, etwas dunkler für weiße Schrift */
+  --slogan-bg: var(--accent-dark); /* Slogan-Balken wie auf dem Plakat, etwas dunkler für weiße Schrift */
   --slogan-fg: #ffffff;
   --slogan-pad: .18em;
   --sw1: #083335; --sw2: #1cabb0;  /* Farbkreis im Umschalter */
@@ -49,6 +49,9 @@
 }
 
 /* 2 · Weiß & Petrol: luftig, helle Faktenleiste */
+/* Vergleichskonzepte 2–10: Wahlkreuz wie bisher in Magenta (11–13 überschreiben es weiter unten) */
+:root[data-concept] { --vote: #bd0071; }
+
 :root[data-concept="2"] {
   --paper: #ffffff; --band: #f4f8f8; --sand: #eef5f5; --sand-2: #d5e6e7; --line: #d9e3e4;
   --header-bg: rgba(255, 255, 255, .92);
@@ -201,12 +204,12 @@
   --heading: #eef4f4;
   --ink: #e1e8e9;
   --ink-soft: #c2ced0;
-  --accent: #1cabb0;
-  --accent-dark: #148e93;
-  --on-accent: #062628;
-  --accent-text: #6fd8dc;
-  --accent-on-dark: #8fe3e6;
-  --vote: #ff4fae;
+  --accent: #5ebfbe;
+  --accent-dark: #3d9998;
+  --on-accent: #003a3c;
+  --accent-text: #7fd3d2;
+  --accent-on-dark: #eee41d;
+  --vote: #eee41d;
   --btn-bg: #eef4f4;
   --btn-hover: #ffffff;
   --btn-fg: #062628;
@@ -220,9 +223,9 @@
   --footer-bg: #041113;
   --ph-bg: rgba(111, 216, 220, .14);
   --shadow: rgba(0, 0, 0, .45);
-  --facts-bg: #0e3b3e; --facts-fg: #eef4f4; --facts-key: #8fe3e6; --facts-line: rgba(255, 255, 255, .14);
+  --facts-bg: #0e3b3e; --facts-fg: #eef4f4; --facts-key: #eee41d; --facts-line: rgba(255, 255, 255, .14);
   --expect-bg: #0e3b3e; --expect-fg: #eef4f4;
-  --slogan-bg: #148e93; --slogan-fg: #ffffff; --slogan-pad: .18em;
+  --slogan-bg: #3d9998; --slogan-fg: #ffffff; --slogan-pad: .18em;
   color-scheme: dark;
 }
 
@@ -373,6 +376,7 @@ p { margin: 0 0 1em; }
 :root:is([data-concept="11"], [data-concept="12"], [data-concept="13"]) .hero h1 span i { display: inline-block; transform: skewX(12deg); }
 /* Gold is too light for text on white, so Mering highlights with a gold band instead */
 [data-theme="mering"] .hero h1 span { color: var(--heading); background: linear-gradient(transparent 64%, var(--accent) 64%, var(--accent) 92%, transparent 92%); -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+:root:not([data-concept]):not([data-theme="mering"]) .hero .eyebrow { display: inline-flex; align-items: center; background: var(--primary); color: var(--accent-on-dark); padding: .45em 1em .45em .5em; border-radius: 999px; }
 .eyebrow .x { color: var(--vote, currentColor); display: inline-grid; place-items: center; width: 1.5em; height: 1.5em; border: 2px solid currentColor; border-radius: 50%; margin-right: .4em; font-size: .9em; }
 /* height:auto overrides the width/height attributes so aspect-ratio decides the frame */
 .hero-photo img, .about-photo img { width: 100%; height: auto; border-radius: var(--radius); object-fit: cover; }
