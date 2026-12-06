@@ -1,8 +1,8 @@
 // Colour concept (?farbe=1..13, default 1 "Plakat"; 11–13 use the Greens' corporate design) plus the header themes
-// standard / dark / mering. Loaded in <head> so colours apply before the first paint.
+// light (standard) / dark. Loaded in <head> so colours apply before the first paint.
 (() => {
   const KEY = 'lm-theme';
-  const THEMES = ['standard', 'dark', 'mering'];
+  const THEMES = ['standard', 'dark'];
   const CONCEPTS = [
     { name: 'Plakat', color: '#005659' },
     { name: 'Weiß & Petrol', color: '#083335' },
@@ -28,9 +28,10 @@
 
   // Previewing a colour concept always starts in its light standard look.
   let stored = null;
-  try { stored = localStorage.getItem(KEY); } catch {}
+  // Hell ist immer der Standard: Dunkel gilt nur nach Klick und nur für diesen Besuch (sessionStorage).
+  try { localStorage.removeItem(KEY); stored = sessionStorage.getItem(KEY); } catch {}
   const initial = !param && THEMES.includes(stored) ? stored : 'standard';
-  const META = { standard: CONCEPTS[concept - 1].color, dark: '#071a1c', mering: '#1b1b1b' };
+  const META = { standard: CONCEPTS[concept - 1].color, dark: '#071a1c' };
 
   function apply(theme, save) {
     // switch colours instantly instead of letting hover transitions fade them
@@ -42,7 +43,7 @@
     if (meta) meta.setAttribute('content', META[theme]);
     document.querySelectorAll('[data-theme-choice]').forEach(b =>
       b.setAttribute('aria-pressed', String(b.dataset.themeChoice === theme)));
-    if (save) { try { localStorage.setItem(KEY, theme); } catch {} }
+    if (save) { try { sessionStorage.setItem(KEY, theme); } catch {} }
   }
 
   apply(initial, false);
