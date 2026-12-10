@@ -4,7 +4,7 @@
   const KEY = 'lm-theme';
   const THEMES = ['standard', 'dark'];
   const CONCEPTS = [
-    { name: 'Plakat', color: '#005659' },
+    { name: 'Plakat', color: '#005263' },
     { name: 'Weiß & Petrol', color: '#083335' },
     { name: 'Navy & Türkis', color: '#001b3d' },
     { name: 'Schiefer & Kupfer', color: '#2e3a44' },

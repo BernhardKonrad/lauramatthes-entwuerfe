@@ -2,19 +2,19 @@
 /* Farbkonzept 1 „Flyer“ (Standard): Petrol + Türkis auf Hellgrau aus dem Flyer-/Plakatentwurf,
    Magenta nur fürs Wahlkreuz. Die Konzepte 2–10 überschreiben nur ihre Farben (?farbe=2 … 10). */
 :root {
-  --primary: #005659;        /* dunkle Fläche: Türkis dunkel vom Plakat */
+  --primary: #005263;        /* dunkle Fläche: Türkis dunkel vom Plakat */
   --on-primary: #ffffff;
-  --heading: #005659;        /* Überschriften auf hellem Grund */
+  --heading: #005263;        /* Überschriften auf hellem Grund */
   --ink: #1a2326;
   --ink-soft: #323d40;
-  --accent: #5ebfbe;         /* Akzent als Fläche: Türkis hell vom Plakat */
-  --accent-dark: #3d9998;    /* Türkis hell, abgedunkelt für weiße Schrift (3,4:1, große Schrift) */
-  --on-accent: #003a3c;      /* Schrift auf der Akzentfläche */
-  --accent-text: #005659;    /* Akzent als Schrift auf hellem Grund */
-  --accent-on-dark: #eee41d; /* Grüngelb vom Plakat – nur auf dunkler Fläche */
-  --vote: #eee41d;           /* Wahlkreuz in Grüngelb wie auf dem Plakat (Magenta ist raus) */
-  --btn-bg: #005659;
-  --btn-hover: #0b6d70;
+  --accent: #40bccf;         /* Akzent als Fläche: Türkis hell vom Plakat */
+  --accent-dark: #2b9aab;    /* Türkis hell, abgedunkelt für weiße Schrift (3,3:1, große Schrift) */
+  --on-accent: #003b47;      /* Schrift auf der Akzentfläche */
+  --accent-text: #005263;    /* Akzent als Schrift auf hellem Grund */
+  --accent-on-dark: #ffcc00; /* Goldgelb vom Plakat – nur auf dunkler Fläche */
+  --vote: #ffcc00;           /* Wahlkreuz in Goldgelb wie auf dem Plakat (Magenta ist raus) */
+  --btn-bg: #005263;
+  --btn-hover: #00657a;
   --btn-fg: #ffffff;
   --paper: #e7e9ec;          /* Seitenhintergrund */
   --surface: #ffffff;        /* Karten */
@@ -23,9 +23,9 @@
   --sand-2: #c9d0d5;
   --line: #c9d0d5;
   --header-bg: rgba(231, 233, 236, .92);
-  --footer-bg: #003a3c;
-  --ph-bg: rgba(94, 191, 190, .22);
-  --shadow: rgba(0, 86, 89, .16);
+  --footer-bg: #003b47;
+  --ph-bg: rgba(64, 188, 207, .22);
+  --shadow: rgba(0, 82, 99, .16);
   --facts-bg: var(--primary);
   --facts-fg: var(--on-primary);
   --facts-key: var(--accent-on-dark);
@@ -204,12 +204,12 @@
   --heading: #eef4f4;
   --ink: #e1e8e9;
   --ink-soft: #c2ced0;
-  --accent: #5ebfbe;
-  --accent-dark: #3d9998;
-  --on-accent: #003a3c;
-  --accent-text: #7fd3d2;
-  --accent-on-dark: #eee41d;
-  --vote: #eee41d;
+  --accent: #40bccf;
+  --accent-dark: #2b9aab;
+  --on-accent: #003b47;
+  --accent-text: #7fd4e1;
+  --accent-on-dark: #ffcc00;
+  --vote: #ffcc00;
   --btn-bg: #eef4f4;
   --btn-hover: #ffffff;
   --btn-fg: #062628;
@@ -223,9 +223,9 @@
   --footer-bg: #041113;
   --ph-bg: rgba(111, 216, 220, .14);
   --shadow: rgba(0, 0, 0, .45);
-  --facts-bg: #0e3b3e; --facts-fg: #eef4f4; --facts-key: #eee41d; --facts-line: rgba(255, 255, 255, .14);
+  --facts-bg: #0e3b3e; --facts-fg: #eef4f4; --facts-key: #ffcc00; --facts-line: rgba(255, 255, 255, .14);
   --expect-bg: #0e3b3e; --expect-fg: #eef4f4;
-  --slogan-bg: #3d9998; --slogan-fg: #ffffff; --slogan-pad: .18em;
+  --slogan-bg: #2b9aab; --slogan-fg: #ffffff; --slogan-pad: .18em;
   color-scheme: dark;
 }
 
@@ -307,7 +307,7 @@ p { margin: 0 0 1em; }
 .theme-picker button[aria-pressed="true"] { box-shadow: 0 0 0 2px var(--heading); }
 .theme-picker .sw { width: 20px; height: 20px; border-radius: 50%; display: block; box-shadow: inset 0 0 0 1px rgba(127,127,127,.35); }
 .sw-standard { background: linear-gradient(135deg, var(--sw1) 50%, var(--sw2) 50%); }
-.sw-dark { background: linear-gradient(135deg, #071a1c 50%, #5ebfbe 50%); }
+.sw-dark { background: linear-gradient(135deg, #071a1c 50%, #40bccf 50%); }
 
 @media (max-width: 760px) {
   .theme-picker { margin-right: 6px; }
