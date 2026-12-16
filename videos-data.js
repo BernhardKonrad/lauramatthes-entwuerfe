@@ -53,14 +53,6 @@ window.LM_VIDEOS = [
     topic: 'verwaltung',
   },
   {
-    title: 'News aus Mering',
-    type: 'video',
-    url: 'https://www.instagram.com/lauramatthes/',
-    video: 'assets/videos/beispiel.mp4',
-    poster: 'assets/videos/beispiel.jpg',
-    duration: '0:42',
-  },
-  {
     title: 'Meine Motivation: Warum ich politisch engagiert bin',
     type: 'bild',
     url: 'https://www.instagram.com/lauramatthes/p/DffFHDXiOIM/',
