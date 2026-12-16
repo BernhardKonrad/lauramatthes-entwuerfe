@@ -30,28 +30,3 @@ if ('IntersectionObserver' in window) {
   }, { threshold: 0.12 });
   revealables.forEach(el => { el.classList.add('reveal'); io.observe(el); });
 }
-
-// Form: submit via fetch on Netlify, show a message locally
-const form = document.querySelector('form[name="anliegen"]');
-const status = form.querySelector('.form-status');
-
-form.addEventListener('submit', async (e) => {
-  e.preventDefault();
-  const button = form.querySelector('button[type="submit"]');
-  button.disabled = true;
-  status.textContent = 'Wird gesendet …';
-  try {
-    const res = await fetch('/', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-      body: new URLSearchParams(new FormData(form)).toString(),
-    });
-    if (!res.ok) throw new Error(res.status);
-    form.reset();
-    status.textContent = 'Danke! Ihre Nachricht ist angekommen. Ich melde mich bei Ihnen.';
-  } catch {
-    status.textContent = 'Das hat leider nicht geklappt. Bitte schreiben Sie mir direkt per E-Mail.';
-  } finally {
-    button.disabled = false;
-  }
-});
