@@ -53,27 +53,6 @@ window.LM_VIDEOS = [
     duration: '0:41',
     topic: 'verwaltung',
   },
-  {
-    title: 'Meine Motivation: Warum ich politisch engagiert bin',
-    type: 'bild',
-    url: 'https://www.instagram.com/lauramatthes/p/DffFHDXiOIM/',
-    poster: 'assets/beitraege/motivation.jpg',
-    topic: 'persoenlich',
-  },
-  {
-    title: 'Wärmeplanung – was heißt das für Mering?',
-    type: 'video',
-    url: 'https://www.instagram.com/lauramatthes/reel/DfSWZ1doUVD/',
-    poster: 'assets/beitraege/waermeplanung.jpg',
-    topic: 'zukunft',
-  },
-  {
-    title: 'Gute Neuigkeiten bei den Kindergarten-Gebühren',
-    type: 'video',
-    url: 'https://www.instagram.com/lauramatthes/reel/DfKNydoI_YV/',
-    poster: 'assets/beitraege/kiga-gebuehren.jpg',
-    topic: 'familien',
-  },
 ];
 
 window.LM_PROFILE = 'https://www.instagram.com/lauramatthes/';

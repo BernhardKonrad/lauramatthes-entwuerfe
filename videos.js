@@ -27,7 +27,7 @@
       <button type="button" class="btn vx-load">Mehr anzeigen</button>
       <a class="vx-all" href="${window.LM_PROFILE}" target="_blank" rel="noopener">Alle Videos von Laura ${ext}</a>
     </div>
-    <p class="vx-note">Beiträge mit ${ext} öffnen sich in einem neuen Tab auf Lauras Social-Media-Kanal.</p>`;
+    ${items.some(it => !it.video) ? `<p class="vx-note">Beiträge mit ${ext} öffnen sich in einem neuen Tab auf Lauras Social-Media-Kanal.</p>` : ''}`;
 
   const grid = app.querySelector('.vx-grid');
   const load = app.querySelector('.vx-load');
