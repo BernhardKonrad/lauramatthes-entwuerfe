@@ -27,12 +27,13 @@ window.LM_VIDEOS = [
     topic: 'nachwahl',
   },
   {
-    title: 'Herzlichen Glückwunsch!',
+    title: 'Bin ich jetzt Bürgermeisterin?',
     type: 'video',
     url: 'https://www.instagram.com/lauramatthes/',
     video: 'assets/videos/glueckwunsch.mp4',
     poster: 'assets/videos/glueckwunsch.jpg',
     duration: '0:32',
+    topic: 'nachwahl',
   },
   {
     title: 'Chef der Verwaltung – aber nicht allein',
